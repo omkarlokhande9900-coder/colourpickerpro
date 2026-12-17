@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- colourpickerpro.com homepage + image sitemap; keep in sync with robots.txt canonical -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://colourpickerpro.com/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/hero-4k.jpg</image:loc>
+      <image:title>Colour picker from image — vivid red, orange and cyan paint clouds hero image</image:title>
+      <image:caption>Fullscreen 4K HDR hero photo for the free online colour picker from image tool</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sunset-4k.jpg</image:loc>
+      <image:title>Sunset photo — Chicago skyline glowing at golden hour</image:title>
+      <image:caption>Sample sunset photo loaded by default in the image color picker</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/abstract-4k.jpg</image:loc>
+      <image:title>Abstract art — aerial texture of turquoise sea foam</image:title>
+      <image:caption>Abstract sample image for picking colors from any image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/ocean-4k.jpg</image:loc>
+      <image:title>Ocean reef photo — a deep blue wave curling close to shore</image:title>
+      <image:caption>Ocean sample image for the color picker from image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-1.jpg</image:loc>
+      <image:title>Grand Central Terminal main hall — sample photo for the image color picker</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-2.jpg</image:loc>
+      <image:title>Canoe on a misty lake — sample photo for the image color picker</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-3.jpg</image:loc>
+      <image:title>Black and white sailboat photograph — sample photo for the image color picker</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-4.jpg</image:loc>
+      <image:title>Storm clouds over green pasture — sample photo for the image color picker</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-5.jpg</image:loc>
+      <image:title>Bare winter tree — sample photo for the image color picker</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://colourpickerpro.com/images/sample-6.jpg</image:loc>
+      <image:title>Canal boat at golden hour in Hamburg — sample photo for the image color picker</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://colourpickerpro.com/about-us.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://colourpickerpro.com/contact-us.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://colourpickerpro.com/privacy-policy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://colourpickerpro.com/terms-and-conditions.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

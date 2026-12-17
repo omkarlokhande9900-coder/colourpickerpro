@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#EA2804" stroke-width="8" stroke-linecap="round" stroke-dasharray="19.5 81" transform="rotate(-90 24 24)"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#FFB020" stroke-width="8" stroke-linecap="round" stroke-dasharray="19.5 81"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#2BB3A3" stroke-width="8" stroke-linecap="round" stroke-dasharray="19.5 81" transform="rotate(90 24 24)"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#3D7BFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="19.5 81" transform="rotate(180 24 24)"/>
+  <circle cx="24" cy="24" r="6" fill="#FFFFFF" stroke="#202020" stroke-width="2"/>
+  <circle cx="24" cy="24" r="2.8" fill="#202020"/>
+</svg>

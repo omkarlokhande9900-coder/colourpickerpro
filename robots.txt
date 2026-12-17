@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# colourpickerpro.com — submit sitemap.xml to Google Search Console after DNS goes live
+Sitemap: https://colourpickerpro.com/sitemap.xml
