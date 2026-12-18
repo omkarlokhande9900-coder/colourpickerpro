@@ -1358,5 +1358,5 @@ function init() {
   const bootImg = new Image();
   bootImg.onload = () => { setSource(bootImg, { name: 'Sunset photo' }); finishBoot(); };
   bootImg.onerror = () => { setSource(makeSample('sunset'), { name: 'Sample — sunset over water' }); finishBoot(); };
-  bootImg.src = 'images/sunset-1920.jpg';
+  bootImg.src = 'images/sunset-1280.webp';
 }

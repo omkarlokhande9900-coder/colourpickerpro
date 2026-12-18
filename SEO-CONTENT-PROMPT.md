@@ -181,8 +181,9 @@ primary keyword and the top secondary keyword.
 ## 5. Title & meta description options
 
 **Applied (recommended — front-loaded main keyword, CTR hooks, ≤60 / ≤160 chars):**
-- Title: `Colour Picker From Image: Get HEX Code Online Free`
-- Meta: `Free colour picker from image — click any photo to get its HEX code, RGB, HSL & CMYK. Extract a palette, check WCAG contrast & copy CSS. No signup needed.`
+- Title: `Colour Picker From Image: HEX, RGB & Palette – Free Online`
+- Meta: `Free online color picker from image — click any pixel for instant HEX, RGB, HSL & CMYK codes. Plus palette extractor, WCAG contrast checker & CSS export.`
+- (Supersedes the earlier applied pair — "Colour Picker From Image: Get HEX Code Online Free" — kept below as an alternative. New pair benchmarks against imagecolorpicker.com's title/meta: adds exact-phrase + palette + contrast/CSS differentiators they lack.)
 
 Alternatives (same rules — rotate only with Search Console CTR evidence):
 - `Free Colour Picker From Image – HEX, RGB & Palette Tool`
